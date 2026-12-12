@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="8.073" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-11T18:24:44" tests="0" file="cypress/e2e/price-sorting.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Magento Luma Pants listing" timestamp="2026-12-11T18:24:44" tests="1" time="8.064" failures="1">
+    <testcase name="Magento Luma Pants listing CYP-01: sorts displayed selling prices in ascending order" time="0.000" classname="CYP-01: sorts displayed selling prices in ascending order">
+      <failure message="The following error originated from your application code, not from Cypress. It was caused by an unhandled promise rejection.
+
+  &gt; Transition was skipped
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application" type="AbortError"><![CDATA[AbortError: The following error originated from your application code, not from Cypress. It was caused by an unhandled promise rejection.
+
+  > Transition was skipped
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,50 @@
+{
+  "Homepage" : {
+    "transaction" : "Homepage",
+    "sampleCount" : 10,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.6999999999999993,
+    "medianResTime" : 2.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 20.0,
+    "pct1ResTime" : 18.400000000000006,
+    "pct2ResTime" : 20.0,
+    "pct3ResTime" : 20.0,
+    "throughput" : 2.5271670457417237,
+    "receivedKBytesPerSec" : 0.6490673174121809,
+    "sentKBytesPerSec" : 0.2887485784685368
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 20,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2.4500000000000006,
+    "medianResTime" : 2.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 20.0,
+    "pct1ResTime" : 3.8000000000000043,
+    "pct2ResTime" : 19.19999999999999,
+    "pct3ResTime" : 20.0,
+    "throughput" : 5.051780752715333,
+    "receivedKBytesPerSec" : 1.27281194746148,
+    "sentKBytesPerSec" : 0.6388726635514018
+  },
+  "Pants category" : {
+    "transaction" : "Pants category",
+    "sampleCount" : 10,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1.2000000000000002,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 2.0,
+    "pct1ResTime" : 2.0,
+    "pct2ResTime" : 2.0,
+    "pct3ResTime" : 2.0,
+    "throughput" : 2.540650406504065,
+    "receivedKBytesPerSec" : 0.6277192898882114,
+    "sentKBytesPerSec" : 0.3523167555894309
+  }
+}

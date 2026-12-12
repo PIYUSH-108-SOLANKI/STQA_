@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-11T23:02:06 IST" name="Magento Luma Selenium" finished-at="2026-12-11T23:02:46 IST" duration-ms="39843">
+    <groups>
+    </groups>
+    <test started-at="2026-12-11T23:02:06 IST" name="Storefront regression" finished-at="2026-12-11T23:02:46 IST" duration-ms="39843">
+      <class name="stqa.tests.ProductDetailsTest">
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.ProductDetailsTest@a4ca3f6]" started-at="2026-12-11T23:02:16 IST" name="startBrowser" finished-at="2026-12-11T23:02:17 IST" duration-ms="875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.ProductDetailsTest.verifyProductDetails()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyProductDetails()[pri:0, instance:stqa.tests.ProductDetailsTest@a4ca3f6]" started-at="2026-12-11T23:02:17 IST" name="verifyProductDetails" description="SEL-03: Verify product details for an item selected from the home page" finished-at="2026-12-11T23:02:19 IST" duration-ms="2244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetails -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.ProductDetailsTest@a4ca3f6]" started-at="2026-12-11T23:02:19 IST" name="stopBrowser" finished-at="2026-12-11T23:02:19 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- stqa.tests.ProductDetailsTest -->
+      <class name="stqa.tests.SearchTest">
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.SearchTest@4795ded0]" started-at="2026-12-11T23:02:06 IST" name="startBrowser" finished-at="2026-12-11T23:02:09 IST" duration-ms="2349" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.SearchTest.verifyProductSearch()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyProductSearch()[pri:0, instance:stqa.tests.SearchTest@4795ded0]" started-at="2026-12-11T23:02:09 IST" name="verifyProductSearch" description="SEL-01: Find a known product using storefront search" finished-at="2026-12-11T23:02:12 IST" duration-ms="3405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductSearch -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.SearchTest@4795ded0]" started-at="2026-12-11T23:02:12 IST" name="stopBrowser" finished-at="2026-12-11T23:02:12 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- stqa.tests.SearchTest -->
+      <class name="stqa.tests.CartTest">
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:19 IST" name="startBrowser" finished-at="2026-12-11T23:02:20 IST" duration-ms="1139" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.CartTest.verifyAddProductToCart()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyAddProductToCart()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:20 IST" name="verifyAddProductToCart" description="SEL-04: Add one selected product to the guest cart" finished-at="2026-12-11T23:02:28 IST" duration-ms="8355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddProductToCart -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:29 IST" name="stopBrowser" finished-at="2026-12-11T23:02:29 IST" duration-ms="155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:29 IST" name="startBrowser" finished-at="2026-12-11T23:02:30 IST" duration-ms="1035" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.CartTest.verifyCartQuantityAndSubtotal()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyCartQuantityAndSubtotal()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:30 IST" name="verifyCartQuantityAndSubtotal" description="SEL-05: Update the guest cart quantity and verify its line subtotal" finished-at="2026-12-11T23:02:39 IST" duration-ms="8994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartQuantityAndSubtotal -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:39 IST" name="stopBrowser" finished-at="2026-12-11T23:02:39 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:39 IST" name="startBrowser" finished-at="2026-12-11T23:02:40 IST" duration-ms="911" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.CartTest.verifyGuestCartProductRemoval()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyGuestCartProductRemoval()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:40 IST" name="verifyGuestCartProductRemoval" description="SEL-06: Remove the only product from a guest cart" finished-at="2026-12-11T23:02:46 IST" duration-ms="6155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGuestCartProductRemoval -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.CartTest@72ea6193]" started-at="2026-12-11T23:02:46 IST" name="stopBrowser" finished-at="2026-12-11T23:02:46 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- stqa.tests.CartTest -->
+      <class name="stqa.tests.CategoryNavigationTest">
+        <test-method is-config="true" signature="startBrowser(java.lang.reflect.Method)[pri:0, instance:stqa.tests.CategoryNavigationTest@55342f40]" started-at="2026-12-11T23:02:12 IST" name="startBrowser" finished-at="2026-12-11T23:02:13 IST" duration-ms="959" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void stqa.tests.CategoryNavigationTest.verifyPantsListing()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="verifyPantsListing()[pri:0, instance:stqa.tests.CategoryNavigationTest@55342f40]" started-at="2026-12-11T23:02:13 IST" name="verifyPantsListing" description="SEL-02: Navigate to the Pants listing from the home page" finished-at="2026-12-11T23:02:15 IST" duration-ms="1944" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPantsListing -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:stqa.tests.CategoryNavigationTest@55342f40]" started-at="2026-12-11T23:02:16 IST" name="stopBrowser" finished-at="2026-12-11T23:02:16 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- stqa.tests.CategoryNavigationTest -->
+    </test> <!-- Storefront regression -->
+  </suite> <!-- Magento Luma Selenium -->
+</testng-results>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Magento Luma Selenium">
+    <test name="Storefront regression">
+        <classes>
+            <class name="stqa.tests.SearchTest"/>
+            <class name="stqa.tests.CategoryNavigationTest"/>
+            <class name="stqa.tests.ProductDetailsTest"/>
+            <class name="stqa.tests.CartTest"/>
+        </classes>
+    </test>
+</suite>

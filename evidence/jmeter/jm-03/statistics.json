@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 10,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.7,
+    "medianResTime" : 2.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 18.0,
+    "pct1ResTime" : 16.500000000000007,
+    "pct2ResTime" : 18.0,
+    "pct3ResTime" : 18.0,
+    "throughput" : 2.5265285497726127,
+    "receivedKBytesPerSec" : 0.5650146854471956,
+    "sentKBytesPerSec" : 0.3281526339060131
+  },
+  "Radiant Tee details" : {
+    "transaction" : "Radiant Tee details",
+    "sampleCount" : 10,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.7,
+    "medianResTime" : 2.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 18.0,
+    "pct1ResTime" : 16.500000000000007,
+    "pct2ResTime" : 18.0,
+    "pct3ResTime" : 18.0,
+    "throughput" : 2.5265285497726127,
+    "receivedKBytesPerSec" : 0.5650146854471956,
+    "sentKBytesPerSec" : 0.3281526339060131
+  }
+}

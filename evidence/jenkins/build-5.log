@@ -1,0 +1,15 @@
+[Pipeline] { (Preparation)
+[Pipeline] { (Selenium)
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 36.47 s -- in TestSuite
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[Pipeline] { (Cypress)
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+[Pipeline] { (JMeter local validation)
+jm-01: 20/20 successful localhost samples (expected 20)
+jm-02: 10/10 successful localhost samples (expected 10)
+jm-03: 10/10 successful localhost samples (expected 10)
+[Pipeline] { (Reporting and artifacts)
+Archiving artifacts
+Recording test results
+Finished: SUCCESS

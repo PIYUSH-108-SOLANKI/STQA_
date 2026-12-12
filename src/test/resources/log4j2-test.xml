@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+    <Properties>
+        <Property name="linePattern">%d{yyyy-MM-dd HH:mm:ss.SSSXXX} %-5level [%t] %c{1} - %msg%n</Property>
+    </Properties>
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${linePattern}"/>
+        </Console>
+        <File name="AutomationFile" fileName="${sys:stqa.logFile:-target/logs/automation.log}" append="false">
+            <PatternLayout pattern="${linePattern}"/>
+        </File>
+    </Appenders>
+    <Loggers>
+        <Logger name="stqa" level="info" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="AutomationFile"/>
+        </Logger>
+        <Root level="warn">
+            <AppenderRef ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>

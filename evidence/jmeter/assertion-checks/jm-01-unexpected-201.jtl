@@ -1,0 +1,15 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797011484679,20,Homepage,201,Created,Guest Virtual Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",268,117,1,1,http://127.0.0.1:8765/,17,0,13
+1797011484702,1,Pants category,201,Created,Guest Virtual Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[1]]]
+
+****** comparison: 20[[[0]]]
+
+/",258,142,1,1,http://127.0.0.1:8765/promotions/pants-all.html,1,0,1

@@ -1,0 +1,13 @@
+{
+  "name": "stqa-cypress-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress end-to-end test for the Magento Luma STQA project",
+  "scripts": {
+    "test": "cypress run --browser chrome --headless",
+    "verify": "cypress verify"
+  },
+  "devDependencies": {
+    "cypress": "16.5.1"
+  }
+}

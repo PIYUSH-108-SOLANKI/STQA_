@@ -1,0 +1,60 @@
+2026-12-11 23:02:06.994+05:30 INFO  [main] BaseTest - event=test_start method=verifyProductSearch
+2026-12-11 23:02:06.995+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:09.335+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:09.341+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:10.770+05:30 INFO  [main] HomePage - event=search_submit
+2026-12-11 23:02:12.843+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyProductSearch file=verifyProductSearch.png
+2026-12-11 23:02:12.855+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-01: Find a known product using storefront search" status=Pass duration_ms=3405
+2026-12-11 23:02:12.994+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:12.996+05:30 INFO  [main] BaseTest - event=test_start method=verifyPantsListing
+2026-12-11 23:02:12.996+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:13.955+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:13.956+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:15.083+05:30 INFO  [main] HomePage - event=pants_listing_open
+2026-12-11 23:02:16.002+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyPantsListing file=verifyPantsListing.png
+2026-12-11 23:02:16.003+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-02: Navigate to the Pants listing from the home page" status=Pass duration_ms=1944
+2026-12-11 23:02:16.130+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:16.131+05:30 INFO  [main] BaseTest - event=test_start method=verifyProductDetails
+2026-12-11 23:02:16.132+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:17.006+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:17.008+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:18.105+05:30 INFO  [main] HomePage - event=product_open
+2026-12-11 23:02:19.359+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyProductDetails file=verifyProductDetails.png
+2026-12-11 23:02:19.360+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-03: Verify product details for an item selected from the home page" status=Pass duration_ms=2244
+2026-12-11 23:02:19.495+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:19.497+05:30 INFO  [main] BaseTest - event=test_start method=verifyAddProductToCart
+2026-12-11 23:02:19.497+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:20.635+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:20.636+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:22.708+05:30 INFO  [main] HomePage - event=product_open
+2026-12-11 23:02:24.335+05:30 INFO  [main] ProductPage - event=variant_select size=M color=Blue
+2026-12-11 23:02:24.434+05:30 INFO  [main] ProductPage - event=add_to_cart quantity=1
+2026-12-11 23:02:26.162+05:30 INFO  [main] ProductPage - event=cart_open
+2026-12-11 23:02:29.056+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyAddProductToCart file=verifyAddProductToCart.png
+2026-12-11 23:02:29.056+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-04: Add one selected product to the guest cart" status=Pass duration_ms=8355
+2026-12-11 23:02:29.212+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:29.213+05:30 INFO  [main] BaseTest - event=test_start method=verifyCartQuantityAndSubtotal
+2026-12-11 23:02:29.213+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:30.247+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:30.247+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:31.523+05:30 INFO  [main] HomePage - event=product_open
+2026-12-11 23:02:33.624+05:30 INFO  [main] ProductPage - event=variant_select size=M color=Blue
+2026-12-11 23:02:33.720+05:30 INFO  [main] ProductPage - event=add_to_cart quantity=1
+2026-12-11 23:02:33.881+05:30 INFO  [main] ProductPage - event=cart_open
+2026-12-11 23:02:36.104+05:30 INFO  [main] CartPage - event=cart_quantity_update quantity=2
+2026-12-11 23:02:39.342+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyCartQuantityAndSubtotal file=verifyCartQuantityAndSubtotal.png
+2026-12-11 23:02:39.343+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-05: Update the guest cart quantity and verify its line subtotal" status=Pass duration_ms=8994
+2026-12-11 23:02:39.497+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:39.498+05:30 INFO  [main] BaseTest - event=test_start method=verifyGuestCartProductRemoval
+2026-12-11 23:02:39.499+05:30 INFO  [main] BaseTest - event=browser_initializing browser=Chrome headless=true
+2026-12-11 23:02:40.409+05:30 INFO  [main] BaseTest - event=browser_ready browser=Chrome
+2026-12-11 23:02:40.410+05:30 INFO  [main] HomePage - event=home_open
+2026-12-11 23:02:41.736+05:30 INFO  [main] HomePage - event=product_open
+2026-12-11 23:02:42.506+05:30 INFO  [main] ProductPage - event=variant_select size=M color=Blue
+2026-12-11 23:02:42.592+05:30 INFO  [main] ProductPage - event=add_to_cart quantity=1
+2026-12-11 23:02:42.768+05:30 INFO  [main] ProductPage - event=cart_open
+2026-12-11 23:02:44.972+05:30 INFO  [main] CartPage - event=cart_item_remove
+2026-12-11 23:02:46.662+05:30 INFO  [main] ReportingListener - event=screenshot_saved method=verifyGuestCartProductRemoval file=verifyGuestCartProductRemoval.png
+2026-12-11 23:02:46.662+05:30 INFO  [main] ReportingListener - event=test_result test="SEL-06: Remove the only product from a guest cart" status=Pass duration_ms=6155
+2026-12-11 23:02:46.812+05:30 INFO  [main] BaseTest - event=browser_closed browser=Chrome
+2026-12-11 23:02:47.059+05:30 INFO  [main] ReportingListener - event=report_written file=target/reports/extent-report.html
